@@ -1,7 +1,7 @@
 <div align="center">
 
   <br>
-  <a href="https://bfmonkey.club/">
+  <a href="https://retex-hub.github.io/bluflix/">
     <img src="bluflix-logo.png" alt="Bluflix Android ve TV Box uygulaması" width="290">
   </a>
 
@@ -81,7 +81,7 @@
 <div align="center">
 
   <br>
-  <a href="https://bfmonkey.club/">Web sitesi</a>
+  <a href="https://retex-hub.github.io/bluflix/">Web sitesi</a>
   &nbsp; · &nbsp;
   <a href="https://t.me/bfmonkey">Telegram</a>
   <br><br>
