@@ -2,7 +2,7 @@
 
   <br>
   <a href="https://retex-hub.github.io/bluflix/">
-    <img src="assets/bluflix-logo.png" alt="Bluflix Android ve TV Box uygulaması" width="290">
+    <img src="docs/assets/bluflix-logo.png" alt="Bluflix Android ve TV Box uygulaması" width="290">
   </a>
 
   <h1>Bluflix</h1>
